@@ -1,4 +1,4 @@
-# PowerBi_Project_Worksheet
+# PowerBi Project Worksheet
 ## Overview
 This project is an interactive Power BI dashboard created to analyze sales performance and business metrics through data visualization and KPI tracking. The dashboard provides insights into sales trends, profitability, and performance indicators to support data driven decision-making.
 
